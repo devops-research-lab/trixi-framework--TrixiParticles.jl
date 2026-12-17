@@ -47,7 +47,7 @@ jobs:
         directories: src,test
     - name: Upload coverage report to Codecov
       if: matrix.os == 'ubuntu-latest' && matrix.version == '1'
-      uses: codecov/codecov-action@v4
+      uses: codecov/codecov-action@v7
       with:
         files: lcov.info
         fail_ci_if_error: true

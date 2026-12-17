@@ -8,7 +8,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - name: Check out project
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
     - name: Set up Julia
       uses: julia-actions/setup-julia@v1
       with:
